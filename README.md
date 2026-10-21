@@ -60,7 +60,7 @@ Experimentos: [Cloud RAM](https://github.com/mr-dieggo/descargarRAM) (Astro) y [
 **Escritorio e IA local:**
 ![Qt (PySide6 y PyQt6)](https://img.shields.io/badge/Qt-PySide6_y_PyQt6-41CD52?logo=qt&logoColor=fff)
 ![Flet](https://img.shields.io/badge/Flet-0175C2?logo=flutter&logoColor=fff)
-![Whisper y whisper.cpp](https://img.shields.io/badge/Whisper-whisper.cpp-412991)
+![Whisper y whisper.cpp](https://img.shields.io/badge/Whisper_y_whisper.cpp-412991)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=fff)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=fff)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=fff)
@@ -88,12 +88,12 @@ Experimentos: [Cloud RAM](https://github.com/mr-dieggo/descargarRAM) (Astro) y [
 
 **Pruebas y seguridad:**
 ![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=fff)
-![Playwright y axe](https://img.shields.io/badge/Playwright-axe-2EAD33)
+![Playwright y axe](https://img.shields.io/badge/Playwright_y_axe-2EAD33)
 ![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F)
 ![Nmap](https://img.shields.io/badge/Nmap-0E83CD)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-000?logo=owasp&logoColor=fff)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?logo=trivy&logoColor=fff)
-![Semgrep, Gitleaks y govulncheck](https://img.shields.io/badge/Semgrep-Gitleaks,_govulncheck-555)
+![Semgrep, Gitleaks y govulncheck](https://img.shields.io/badge/Semgrep,_Gitleaks_y_govulncheck-555)
 
 ## Actividad en GitHub
 
