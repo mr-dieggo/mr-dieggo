@@ -61,12 +61,8 @@ En mi práctica en el Poder Judicial también puse en producción un gestor de i
 ## Actividad en GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mr-dieggo&show_icons=true&count_private=true&hide_rank=true&hide_border=true&theme=github_dark&locale=es">
-  <img alt="Estadísticas de GitHub de Diego Molina: estrellas, commits, pull requests e issues." src="https://github-readme-stats.vercel.app/api?username=mr-dieggo&show_icons=true&count_private=true&hide_rank=true&hide_border=true&locale=es" height="165">
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mr-dieggo&theme=github-dark-blue&hide_border=true&locale=es">
-  <img alt="Racha de contribuciones de Diego Molina en GitHub." src="https://streak-stats.demolab.com/?user=mr-dieggo&hide_border=true&locale=es" height="165">
+  <img alt="Contribuciones totales y racha de Diego Molina en GitHub." src="https://streak-stats.demolab.com/?user=mr-dieggo&hide_border=true&locale=es" height="165">
 </picture>
 
 ## Contacto
