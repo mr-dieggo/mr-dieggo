@@ -1,11 +1,77 @@
-<h1 align="center">Hi <img src="https://em-content.zobj.net/source/telegram/386/waving-hand_1f44b.webp" width="30"> I'm Diego Molina</h1>
-<h3 align="center"><img src="https://em-content.zobj.net/source/telegram/386/books_1f4da.webp" width="30"> A developer of Civil Engineering in Computer Sciences</h3>
+<a href="https://mrdieggo.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+    <img alt="Diego Molina, Ingeniero Civil en Informática. Software full-stack, IA local y ciberseguridad desde Osorno, Chile." src="./assets/banner-dark.png" width="100%">
+  </picture>
+</a>
 
-<h3 align="left"><img src="https://em-content.zobj.net/source/telegram/386/inbox-tray_1f4e5.webp" width="30"> Connect with me:</h3>
-<p align="right"><a href="https://github.com/mr-dieggo" target="_blank"><img alt="Github" src="https://img.shields.io/badge/Github-mr dieggo-white?style=for-the-badge&logo=GitHub&logoColor=white&labelColor=101010" height="25"/></a> <a href="https://www.linkedin.com/in/diego-molinar" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Diego_Molina-0077B5?style=for-the-badge&logo=LogMeIn&logoColor=white&labelColor=101010" height="25"/></a> <a href="https://discord.com/users/daxll" target="_blank"><img alt="Discord" src="https://img.shields.io/badge/Discord-daxll-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=101010" height="25"/></a> <a href="https://www.instagram.com/m.r_diego/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@m.r__diego-FF0069?style=for-the-badge&logo=instagram&logoColor=white&labelColor=101010" height="25"/></a></p>
+Soy Ingeniero Civil en Informática (Universidad de Los Lagos, 2025) y me muevo entre el desarrollo de software, la infraestructura de TI y la ciberseguridad. Hoy cofundo y desarrollo **Pide Sano**, un marketplace de delivery de comida saludable en Osorno: API en Go, apps en Expo y sitio web en Next.js.
 
-<h3 align="left"><img src="https://em-content.zobj.net/source/telegram/386/technologist_1f9d1-200d-1f4bb.webp" width="30"> Languages and tools:</h3>
-<p align="right"><img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff" height="20"/><img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white"height="20"/><img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Dart-%230175C2.svg?logo=dart&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white"height="20"/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000"height="20"/><img src="https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white"height="20"/><img src="https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB"height="20"/><img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white"height="20"/><img src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB"height="20"/><img src="https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Firebase-039BE5?logo=Firebase&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?logo=google-cloud&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Chart.js-FF6384?logo=chartdotjs&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff"height="20"/><img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white"height="20"/><img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black"height="20"/><img src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white"height="20"/><img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white"height="20"/></p>
+Busco roles en gestión de TI, desarrollo de software o ciberseguridad, en Osorno o en remoto.
 
-<h3 align="left"><img src="https://em-content.zobj.net/source/telegram/386/bar-chart_1f4ca.webp" width="30"> My stats in GitHub:</h3>
-<p align="right"><img src="https://github-readme-stats.vercel.app/api?username=mr-dieggo&theme=chartreuse-dark&show_icons=true&hide_border=false&count_private=true" height="100"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-dieggo&theme=chartreuse-dark&show_icons=true&hide_border=false&layout=compact" height="100"><img src="https://github-readme-streak-stats.herokuapp.com/?user=mr-dieggo&theme=chartreuse-dark&hide_border=false" height="100"></p>
+> **English:** Computer Engineer from Osorno, Chile, and co-founder of Pide Sano, a healthy-food delivery marketplace. I build full-stack software, offline AI tools and cybersecurity tooling. Open to IT management, software development and cybersecurity roles, on-site or remote. More at [mrdieggo.dev/en](https://mrdieggo.dev/en/).
+
+## Proyectos
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [PICIR](https://github.com/mr-dieggo/PICIR) | Mi proyecto de título: aplicación de escritorio que escanea redes internas con Nmap, detecta vulnerabilidades y revisa los registros de un honeypot. | Python, PySide6, Nmap, Paramiko |
+| [Transcriptor con IA local](https://github.com/donmcontreras/Whisper-Transcriptor) | Hecho en equipo para el Juzgado de Familia de Osorno: transcribe audio y video con whisper.cpp sin que el audio salga del computador. | Python, Flet, FFmpeg |
+| [Portafolio](https://github.com/mr-dieggo/porfolio.dev) | Mi sitio personal, bilingüe y con Lighthouse 100 en las cuatro categorías. | Astro, Tailwind CSS, Cloudflare Workers |
+| [Cloud RAM](https://github.com/mr-dieggo/descargarRAM) | Página satírica para "descargar RAM desde la nube". | Astro, TypeScript |
+| [Departure Time](https://github.com/mr-dieggo/departure-time) | Cuentas regresivas para fechas, horas del día o días del mes. | React, TypeScript, Vite |
+
+En mi práctica en el Poder Judicial también puse en producción un gestor de inventario web en Next.js y MySQL (repositorio privado).
+
+## Tecnologías
+
+**Lenguajes:**
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=fff)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)
+
+**Frontend y móvil:**
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=fff)
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=fff)
+
+**Backend y escritorio:**
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=fff)
+![Express](https://img.shields.io/badge/Express-000?logo=express&logoColor=fff)
+![Qt (PySide6)](https://img.shields.io/badge/Qt_(PySide6)-41CD52?logo=qt&logoColor=fff)
+![Flet](https://img.shields.io/badge/Flet-0175C2?logo=flutter&logoColor=fff)
+
+**Datos e infraestructura:**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=fff)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=fff)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=fff)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=fff)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000)
+
+## Actividad en GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mr-dieggo&show_icons=true&count_private=true&hide_rank=true&hide_border=true&theme=github_dark&locale=es">
+  <img alt="Estadísticas de GitHub de Diego Molina: estrellas, commits, pull requests e issues." src="https://github-readme-stats.vercel.app/api?username=mr-dieggo&show_icons=true&count_private=true&hide_rank=true&hide_border=true&locale=es" height="165">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mr-dieggo&theme=github-dark-blue&hide_border=true&locale=es">
+  <img alt="Racha de contribuciones de Diego Molina en GitHub." src="https://streak-stats.demolab.com/?user=mr-dieggo&hide_border=true&locale=es" height="165">
+</picture>
+
+## Contacto
+
+- Portafolio: [mrdieggo.dev](https://mrdieggo.dev/) ([English](https://mrdieggo.dev/en/))
+- LinkedIn: [linkedin.com/in/diego-molinar](https://www.linkedin.com/in/diego-molinar)
+- Correo: [mrx.dieggo@gmail.com](mailto:mrx.dieggo@gmail.com)
+- CV: [español](https://mrdieggo.dev/CV-Diego-Molina.pdf) · [English](https://mrdieggo.dev/CV-Diego-Molina-EN.pdf)
