@@ -28,7 +28,7 @@ Busco jornada completa en desarrollo de software, gestión de TI o cibersegurida
 
 - [**Pide Sano**](https://mrdieggo.dev/#pide-sano) (privado): marketplace de comida saludable, en desarrollo. Soy cofundador y dirijo el producto y su desarrollo. Go, Expo, Next.js y PostgreSQL.
 - [**PICIR**](https://github.com/mr-dieggo/PICIR): mi proyecto de título: escanea redes internas, detecta vulnerabilidades y revisa un honeypot. Python, PySide6 y Nmap.
-- [**Job Sniper**](https://github.com/NikoMalek/job-sniper-discord-bot): bot de Discord de código abierto: integré 5 de sus 10 portales de empleo y corregí problemas de seguridad. Go, SQLite y Cloudflare Workers.
+- [**Job Sniper**](https://github.com/NikoMalek/job-sniper-discord-bot): bot de Discord de código abierto: integré 5 de sus 10 portales de empleo y corregí problemas de seguridad. Go, SQLite y Cloudflare Workers. [Ver sitio](https://jobsniper.nikomalek.dev/).
 - [**Transcriptor**](https://github.com/donmcontreras/Whisper-Transcriptor): junto a un compañero, para el Juzgado de Familia de Osorno: el audio nunca sale del computador. Python, Flet y whisper.cpp.
 - [**Inventario PJUD**](https://mrdieggo.dev/#inventario-pjud) (privado): junto a un compañero, para el mismo juzgado. Lo usan tres personas; la base de datos la hice yo. Next.js, TypeScript y MySQL.
 - [**Mi Taller**](https://github.com/katiaarevalo/mi-taller-app): gestión para un taller de desabolladura y pintura, en un equipo de siete. React, Express y MySQL.
